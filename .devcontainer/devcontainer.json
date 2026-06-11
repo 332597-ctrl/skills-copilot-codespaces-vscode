@@ -1,0 +1,11 @@
+{
+  //Name this configuration
+  "name": "Codspace for Skills!",
+  "Customizations":{
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot"
+      ]
+    }
+  }
+}
